@@ -8,6 +8,7 @@ The index of the files in this repository. The project overview is in the [READM
 | --- | --- |
 | [`source.json`](../source.json) | The source AltStore and SideStore read: its name, the apps, their versions, release notes and screenshots |
 | [`icons/ipa.png`](../icons/ipa.png) | IPA's icon, used as the source icon too |
+| [`LICENSE`](../LICENSE) | The MIT License for the source, the pages and the script |
 | [`screenshots/ipa/`](../screenshots/ipa/) | The five IPA screenshots the source shows: search, app, downloads, accounts and settings |
 
 ## The pages
