@@ -7,7 +7,7 @@
 <img alt="Source" src="https://img.shields.io/badge/source-AltStore%20%7C%20SideStore-62626a?labelColor=232227">
 <img alt="Apps" src="https://img.shields.io/badge/apps-1-62626a?labelColor=232227">
 <img alt="Python" src="https://img.shields.io/badge/python-3-3776AB?labelColor=232227&logo=python&logoColor=white">
-<img alt="License" src="https://img.shields.io/badge/license-all%20rights%20reserved-62626a?labelColor=232227">
+<img alt="License" src="https://img.shields.io/badge/license-MIT-62626a?labelColor=232227">
 </p>
 
 <p align="center">
@@ -75,7 +75,7 @@ For IPA, `scripts/release.sh` in the IPA repository creates the release and runs
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme/mark-dark.svg"><img src="docs/readme/mark-light.svg" alt="" width="24"></picture> License
 
-No license yet. All rights reserved.
+Licensed under the [MIT License](LICENSE). The screenshots in `screenshots/ipa/` show other companies' app icons and names, which stay their owners' and are not covered by this license.
 
 AltStore, SideStore, Apple and App Store are trademarks of their owners, used here only to name what the source works with. This project is not affiliated with, endorsed by or sponsored by any of them.
 
